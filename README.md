@@ -2,7 +2,7 @@
 
 ### 👨‍💻 IT Specialist | Database Administrator | Developer
 
-Mən İT infrastrukturunun idarə edilməsi, verilənlər bazası arxitekturası və proqram təminatı hazırlanması sahəsində fəaliyyət göstərirəm. Texnologiyanı sadəcə istifadə etməyi deyil, onu avtomatlaşdırmaq və səmərəli həllər yaratmağı sevirəm.
+Mən İT infrastrukturunun idarə edilməsi, verilənlər bazası arxitekturası və proqram təminatı hazırlanması sahəsində fəaliyyət göstərirəm. Texnologiyanı sadəcə istifadə etməyi deyil, onu avtomatlaşdırmaq və səmərəli həllər yaratmağı.
 
 ---
 
